@@ -1,0 +1,185 @@
+/* Global styles */
+html {
+    /* Enable smooth scrolling for anchors */
+    scroll-behavior: smooth;
+}
+
+.font-inter {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Base adjustment for sections */
+.min-h-screen-adjust {
+    min-height: calc(100vh - 80px); 
+    /* 100vh minus header height (80px) */
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+/* Logo Styling */
+.logo {
+    height: 64px;
+    width: 64px;
+    border-radius: 50%;
+    background-image: url(data:image/png;base64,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);
+    background-size: cover;
+    background-position: center;
+    border: 2px solid #06B6D4; /* Cyan border */
+    box-shadow: 0 0 10px rgba(6, 182, 212, 0.5);
+}
+
+/* Header/Navigation Styling */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 20px;
+    height: 80px;
+}
+
+.nav-link {
+    display: block;
+    padding: 10px 15px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    font-weight: 600;
+    color: #9CA3AF;
+}
+
+/* Active/Hover states for navigation links */
+.nav-link:hover {
+    color: #E5E7EB;
+    background-color: #1F2937;
+}
+
+/* Scroll offset for fixed header */
+#home,
+#profile,
+#portfolio,
+#message-us {
+    scroll-margin-top: 80px;
+}
+
+/* Section Title Styling */
+.section-title {
+    font-size: 2.25rem;
+    font-weight: 800;
+    margin-bottom: 40px;
+    color: #E5E7EB;
+    text-align: center;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: #06B6D4;
+    /* Cyan */
+    margin: 8px auto 0;
+    border-radius: 2px;
+}
+
+/* Profile Section Specific: Photo Banner Styling */
+.banner-photo {
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3BlYZ25JzD051AxvAzVHy9hs4h8MbgV5o5Q&s');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.banner-photo>div {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+/* Portfolio Card Styling */
+.project-card {
+    background-color: #1F2937;
+    /* Gray-800 */
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+    border: 1px solid #374151;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 20px -5px rgba(0, 0, 0, 0.5), 0 0 15px rgba(6, 182, 212, 0.3);
+}
+.warna-judul {
+        color: #ec2323 !important;
+    }
+
+/* Form Input Styling */
+.form-input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    background-color: #1F2937;
+    border: 1px solid #374151;
+    color: #E5E7EB;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: #06B6D4;
+    /* Cyan */
+    box-shadow: 0 0 0 3px rgba(6, 182, 212, 0.5);
+}
+
+/* Responsive navigation - Adjusting for small screens */
+@media (max-width: 768px) {
+
+    /* Adjustment for fixed header scroll offset on smaller screens */
+    #home,
+    #profile,
+    #portfolio,
+    #message-us {
+        scroll-margin-top: 100px;
+    }
+
+    .main-header {
+        /* Change header layout to vertical */
+        flex-direction: column;
+        justify-content: flex-start;
+        height: auto;
+        padding: 10px 20px;
+        padding-top: 20px; /* Space for logo */
+    }
+
+    .logo {
+        width: 50px;
+        height: 50px;
+        justify-content: center;
+        margin-left: auto;
+        margin-right: auto;
+        margin-bottom: 15px; /* Space between logo and nav */
+    }
+
+    #nav-menu {
+        /* Make navigation horizontal and centered */
+        flex-direction: row;
+        justify-content: center;
+        width: 100%;
+        gap: 12px;
+    }
+
+    .nav-link {
+        /* Smaller size for mobile links */
+        padding: 8px 5px;
+        font-size: 0.8rem;
+        text-align: center;
+        width: auto;
+        border: none;
+    }
+   
+    /* Ensure 'Message Us' button remains distinguishable */
+    .nav-link.border {
+        border: 1px solid #10B981 !important;
+        padding: 8px 10px !important;
+    }
+}

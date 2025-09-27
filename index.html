@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sugeng Suruh</title>
+    <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKMAAACUCAMAAADIzWmnAAAAbFBMVEX///8AAAAhHyD9/Pzi4uLs7Ozy8vIcGhu/wL8TERLf3990dHTc3NyEhIT39/fQ0NAYFheam5tQT1AvLi8pJyhCQEGtrKw4NzimpqYIAwYOCw26urp+fn7KysqysrKQkJBkZGRcXFxISEhsbGxqPlSDAAAHJklEQVR4nO2biZKjug6GETth3wI47Lz/O15JNul0n0zmVp10OXXKf9UMNKTDN7K1WGYsy8jIyMjIyMjIyMjIyMjIyMjI6L+hpMx0I/xVObShoxviL8ptEa0X3RSvlduBHUHq6eZ4JWK0bRh1c7ySYox1c7ySYXyDMs/Ko+ITGe9BO9kXy1+a4uMYnTKUJ15qQ4nHqQ4+i9G5dcCMfm+LgBmztvgoxjyGIiJGvwP0FWb0P4rRT5vBtpnxArb9kYwj2U4yuv9k/Iz6JxX2C8bwI3L2a8Yk1c1HesGIfB6EugFR6fAHxgByZBSdbkBUX4injBH0eEwAXM2A2YTh8QieMcJMH1iFPOpTclT4d948Y7zRB0Kw2Zza5KYAzIi5+Sejw4ExxBoNJn2E2bUDO5J2fMLIiFz96FsguuuAANE/x1rWFIRZBoS44JmvhzFpOAX+ZCygLSXRZSfiYcNBd6+aGOtnjNBeZajBKpfipujox7H8HMZLF8oawu/rgW4PNSFO8EGMyjvcueFayIbDw2t5qyv8PDLWQQG384a/tEArLlsAd6YutYg0hZ9HxsCuFGJ2iUGwDYthTejKHBSFrpT9yDgqO2XzARwicZhbHl8/xVEHTW79yJhJR3H6KuI6DUMklFzb5hUii11TeFSMw65+dPIF5DREwm5hKhx3vFJ02pp8zAidqmCnNFCDHEBQ8kT0l44uFVRF+nosmZAzS3tZ+W5LR7EjUcs0k/UdR0hRI6IT6mIcOunM06oGGaNN1fPc9G+dipArBfFZV3y0G55n7hiIO+HEnuLMlYjYqtLQU61pBZu0lEOcKyhXHuyDpyHbkO1aiIqv9NoqSBfnmeXFZzgsUgniXSs18hghyXzeorHl7FDjSSJGEEsbWtdqiFSEXHjcpxYqXeGR5Fc8zsJeZTPCmwfpKRgh0zNCwv7yO35bpVwabHKUMc2chE3PZvXKBmDV2kzxa8oioLbdwtOXh7qXWGU3CBgdK9M41j7l4i7n81zFyCFaZQHhXm0IYL9RNNfLGCnEtOGZOcA6yRhe7lAI3ujyVUjSI+eAhqdivlPaowjJaxnHTYUoRMT1Y1LrKsykJnHQ4VZEnGVSNeyjALRoTNVG1kOqef81pebiVPBeTJUzTL42UOCY5zTmSQWV9kbujAGmQitGDY9oFu4QRdCN7NgJBsdVJ91deRFgGcvDHB4QFecKO18w14w6U8yXLl1kA3mHt6GfQCtLxeRohgH6T3kX4BbwHsdcCJyUXFF6YQWIqzXo/NC0p9Svpf432dAvKxjQoLN2b/kSFpE5bR9x3uP9QhBN9ZGvfCQLDrRzA6jXtNfdAv+jPB8tmieXz/BlIyMjIyOW4/XHdpSJSsBT/6P89258+8x+fn8l9eFjtsnK8eu3smv/5nojSwtgxXIxMIL97V/QN/L2qJgSUCoetjxygPbO7MGbdxqyAx93LKsA2lZDpfDYg3cWvL0uWHNDK9fVFwj2bduwJH9ohMe4kr1vEnvNe1vkzgiFbCr1cfaEsYTo8OXJUCtG2SjzdjjO8ffAroburNbezZhE4nySLzeJvjH6Qpw9JzTorBip1HXwg8dJtcCGUyD/JUZ88o/5/Y3x+vDkblgdychdcm+D86UUNGlvrbzZ/RuMlQjokOQo2ab9xniAfY6nk8LuMWOUzujX+1c/aobOo3cC8t9h7ERLhxhXqI3ccPvGWA37veIuoUuY0ZZ+HZ3O62zUJ/Uq5XRvZ9wFe0Lata3yzG+M61DfGRcZXi5QbGMcx1sDyssw8Fx8PyuHzv0VRgwq9CDf873oCWOJj1en/gYbb2Iqv7ZCW+10riLYKBqd73+8mzGE4Xz34BmjC0OsNoUnFUCVX6N2dcFWSQAC8SuM/jYUV2ZwxRNGsjNvcDg5RI2jGOXuV17LzfUF190h6arokfG9L/3kgRjGOZyXVshnp9D0JYtGGcMKbNfbnAaikGjo12OPwl8QNOhue38LZIVVMopDfsW7UmKCWXCIBgC7ZDuNuJSWkkZBSBB4qZssZcfzvnTsHoIzU89QELUXDGdKfxOjlfVHtVeHet/E6o9Y6lDh7jby7XumU/fHUnpTfCznN3npQYPsx3e9i5Fe+Xa9e2vEuet+//H2/QNfP1oP584fvsLI6N8oy3Pu5OXc+fbw3MU/XpJwsLzQRMvQnXGeZug6no7dLucY48VBHx7jFCHTzfJsDEVpPFK1eeFsmHS5FU+Wv+ZZpaNfeo1xKYbpGqNzjHltaeeRmrhpYlVotn5ZibFd/ZheNK365W/f9xsaZTIbMUReFzrWyzLTbsiy0Z7x1OKNZJ3SmAJ72Wrp901V5t8c67paWRUSY+IzY0918K0qY+o/b1ZKr3xYiab/FNC3O9Uu5d6SRRdEWXCsF5p3Di7C/MO1ksOyNmb8iBfZjYyMjIyMjIyMjIyMjIyMjIyM/k/9D5dqa55Ax+FwAAAAAElFTkSuQmCC">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body class="bg-gray-900 text-gray-100 font-inter">
+
+    <header
+        class="main-header fixed top-0 left-0 right-0 z-50 bg-gray-900/95 backdrop-blur-sm border-b border-gray-800 shadow-lg">
+        <div class="logo"></div>
+        <nav class="w-full md:w-auto">
+            <ul id="nav-menu" class="flex flex-col md:flex-row h-full items-center gap-2">
+                <li><a class="nav-link" href="#home">Beranda</a></li>
+                <li><a class="nav-link" href="#profile">Profile</a></li>
+                <li><a class="nav-link" href="#portfolio">Portfolio</a></li>
+                <li><a class="nav-link border border-cyan-500 bg-cyan-500/10 text-cyan-400 hover:bg-cyan-500/20"
+                        href="#message-us">Hubungi Kami</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="pt-[80px]" id="main-content">
+        <section id="home"
+            class="min-h-screen-adjust flex flex-col justify-center items-center text-center p-8 bg-gray-900">
+            <h1 class="text-4xl sm:text-6xl font-extrabold mb-4 leading-tight">
+                Selamat Datang, <span id="username"
+                    class="text-transparent bg-clip-text bg-gradient-to-r from-red-400 to-yellow-400">Visitor</span>!
+            </h1>
+            <p class="text-xl sm:text-2xl text-gray-400 max-w-3xl">
+                Kami adalah <a class="font-bold">SUGENG SURUH</a>, inovasi dalam digital.
+            </p>
+            <a href="#profile"
+                class="mt-8 px-6 py-3 text-lg font-semibold rounded-lg bg-red-600 hover:bg-red-700 transition duration-300 shadow-xl">
+                Profile Kami
+            </a>
+        </section>
+
+        <div class="container mx-auto px-4">
+            <hr class="border-gray-800">
+        </div>
+
+        <section id="profile"
+            class="min-h-screen-adjust flex flex-col justify-center p-8 bg-gray-900 max-w-6xl mx-auto">
+            <h2 class="section-title">Profile</h2>
+
+            <div class="max-w-6xl mx-auto w-full">
+
+                <div class="banner-photo w-full h-64 md:h-96 rounded-xl overflow-hidden mb-12 shadow-2xl">
+                    <div class="flex items-center justify-center h-full bg-black/50 p-4">
+                        <p class="text-2xl md:text-5xl font-extrabold text-white text-center tracking-wider">
+                            PERUSAHAAN DIGITAL SEJAL 2024
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col lg:flex-row gap-8">
+
+                    <div
+                        class="lg:w-1/2 mb-4 lg:mb-0 p-6 md:p-10 bg-gray-800 rounded-lg shadow-xl border border-gray-700">
+                        <h3 class="text-3xl font-bold warna-judul mb-4">Tentang SUGENG SURUH</h3>
+                        <p class="text-lg text-gray-300 leading-relaxed">
+                            Sugeng Suruh adalah perusahaan digital yang bergerak di bidang layanan teknologi informasi dan solusi berbasis internet. Berdiri dengan semangat inovasi dan keberlanjutan, Sugeng Suruh hadir untuk membantu masyarakat, bisnis, maupun institusi dalam memanfaatkan teknologi secara maksimal.
+                        </p>
+                    </div>
+
+                    <div class="lg:w-1/2 flex flex-col gap-8">
+
+                        <div
+                            class="p-8 bg-gray-800 border-t-4 border-red-500 rounded-lg shadow-xl border border-gray-700">
+                            <h4 class="text-2xl font-bold warna-judul mb-3">Visi Kami</h4>
+                            <p class="text-gray-400">
+                                Menjadi perusahaan digital terpercaya yang mendorong transformasi teknologi untuk meningkatkan kualitas hidup masyarakat dan daya saing bisnis di era digital.
+                            </p>
+                        </div>
+
+                        <div
+                            class="p-8 bg-gray-800 border-t-4 border-red-500 rounded-lg shadow-xl border border-gray-700">
+                            <h4 class="text-2xl font-bold warna-judul mb-3">Misi Kami</h4>
+                            <ul class="list-disc list-inside text-gray-400 space-y-2">
+                                <li>Menghadirkan solusi teknologi inovatif yang mudah diakses, aman, dan bermanfaat bagi semua kalangan.</li>
+                                <li>Mengembangkan aplikasi, website, dan layanan digital yang ramah pengguna serta relevan dengan kebutuhan pasar.</li>
+                                <li>Menciptakan ekosistem digital yang berkelanjutan dengan mengutamakan kreativitas, kolaborasi, dan integritas.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <section id="portfolio" class="min-h-screen-adjust flex flex-col justify-center p-8 bg-gray-900">
+            <h2 class="section-title">Projek Kami</h2>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto w-full">
+
+                <div class="project-card"> 
+    <i class="fas fa-laptop-code text-4xl text-indigo-400 mb-4"></i>
+    <h3 class="text-xl font-bold text-white mb-2">Portal EduTech</h3>
+    <p class="text-gray-400 mb-4">
+        Platform pembelajaran daring modern dengan kuis interaktif, pelacakan progres, 
+        serta rekomendasi berbasis AI. Dibangun menggunakan Next.js dan Node.js.
+    </p>
+    <a href="#"
+        class="text-sm font-semibold text-teal-400 hover:text-teal-300 transition duration-200">
+        Lihat Studi Kasus &rarr;
+    </a>
+</div>
+
+<div class="project-card">
+    <i class="fas fa-cloud text-4xl text-yellow-400 mb-4"></i>
+    <h3 class="text-xl font-bold text-white mb-2">SkyStore Cloud</h3>
+    <p class="text-gray-400 mb-4">
+        Solusi penyimpanan cloud yang dapat diskalakan dengan enkripsi end-to-end 
+        dan fitur kolaborasi tim. Cocok untuk startup maupun perusahaan besar.
+    </p>
+    <a href="#"
+        class="text-sm font-semibold text-teal-400 hover:text-teal-300 transition duration-200">
+        Lihat Studi Kasus &rarr;
+    </a>
+</div>
+
+<div class="project-card">
+    <i class="fas fa-robot text-4xl text-pink-400 mb-4"></i>
+    <h3 class="text-xl font-bold text-white mb-2">SmartBot Assistant</h3>
+    <p class="text-gray-400 mb-4">
+        Chatbot bertenaga AI yang dapat diintegrasikan dengan website dan aplikasi 
+        untuk memberikan layanan pelanggan instan serta mengotomatiskan alur kerja.
+    </p>
+    <a href="#"
+        class="text-sm font-semibold text-teal-400 hover:text-teal-300 transition duration-200">
+        Lihat Studi Kasus &rarr;
+    </a>
+</div>
+
+
+
+            </div>
+        </section>
+        <section id="message-us" class="min-h-screen-adjust flex flex-col justify-center items-center p-8 bg-gray-900">
+            <h2 class="section-title">Hubungi Kami</h2>
+
+            <div id="contact-container"
+                class="w-full max-w-6xl mx-auto flex flex-col lg:flex-row lg:justify-center gap-8">
+
+                <form id="contact-form"
+                    class="w-full lg:w-1/2 bg-gray-800 p-8 rounded-xl shadow-2xl border border-gray-700">
+                    <div class="mb-5">
+                        <label for="name" class="block mb-2 text-gray-300 font-medium">Name:</label>
+                        <input type="text" id="name" name="name" class="form-input" required>
+                        <span id="error-name" class="text-red-400 text-sm mt-1 hidden"></span>
+                    </div>
+
+                    <div class="mb-5">
+                        <label for="email" class="block mb-2 text-gray-300 font-medium">Email:</label>
+                        <input type="email" id="email" name="email" class="form-input" required>
+                        <span id="error-email" class="text-red-400 text-sm mt-1 hidden"></span>
+                    </div>
+
+                    <div class="mb-5">
+                        <label for="message" class="block mb-2 text-gray-300 font-medium">Message:</label>
+                        <textarea id="message" name="message" class="form-input h-32 resize-none" required></textarea>
+                        <span id="error-message" class="text-red-400 text-sm mt-1 hidden"></span>
+                    </div>
+
+                    <button type="button" onclick="validateForm()"
+                        class="w-full bg-green-600 text-white p-3 rounded-lg font-semibold hover:bg-green-700 transition duration-300 focus:outline-none focus:ring-2 focus:ring-green-500 focus:ring-opacity-50">
+                        Send Message
+                    </button>
+                </form>
+
+                <div id="form-results"
+                    class="w-full lg:w-1/2 p-8 bg-gray-700 rounded-xl shadow-2xl border border-gray-600 hidden">
+                    <h3 class="text-xl font-bold text-green-400 mb-4 border-b border-gray-600 pb-2">Your Message
+                        Summary:</h3>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-950 border-t border-gray-800">
+        <p class="text-center p-6 text-gray-500 text-sm">@2024 SUGENG SURUH. All rights reserved.</p>
+    </footer>
+
+    <div id="welcome-modal" class="fixed inset-0 z-[100] p-4 flex justify-center items-center transition-opacity duration-500 
+                md:top-0 md:right-0 md:justify-end md:items-start md:p-4 hidden">
+        <div id="modal-content-wrapper" class="bg-gray-800 p-6 rounded-xl shadow-2xl w-full max-w-sm border border-cyan-700 
+                transform transition-transform duration-500 translate-y-0 md:max-w-xs">
+
+            <h3 class="text-xl font-bold warna-judul mb-2">Selamat Datang!</h3>
+            <p class="text-gray-300 mb-4 text-sm">Masukkan nama anda.</p>
+
+            <input type="text" id="modal-username-input" placeholder="Your Name"
+                class="form-input w-full p-2 text-sm mb-3 bg-gray-700 border-gray-600 focus:border-blue-500 focus:ring-blue-500"
+                required>
+
+            <div class="flex gap-2">
+                <button id="modal-submit-button"
+                    class="flex-1 bg-red-600 text-white text-sm p-2 rounded-lg font-semibold hover:bg-red-700 transition duration-300">
+                    Lanjutkan
+                </button>
+                <button id="modal-guest-button"
+                    class="flex-1 bg-gray-600 text-gray-300 text-sm p-2 rounded-lg font-semibold hover:bg-gray-700 transition duration-300">
+                    Tamu
+                </button>
+            </div>
+
+            <p id="modal-error-message" class="text-red-400 text-xs mt-2 text-center hidden">Name cannot be empty.</p>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
